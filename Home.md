@@ -1,4 +1,4 @@
-# Online House Rental Management System
+# Online Mobile Store
 
 > CSE327 Project
 
